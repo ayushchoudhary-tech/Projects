@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ayush Choudhary - Minimalist 3D Interactive Portfolio. Explore education, projects, certifications, and skills.">
+  <title>Ayush Choudhary | 3D Interactive Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Project Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <h1 class="loader-title">AYUSH CHOUDHARY</h1>
+      <p class="loader-subtitle">SYSTEM INITIALIZING</p>
+      <div class="loader-bar-container">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <div id="loader-status" class="loader-status">LOADING ENGINE...</div>
+    </div>
+  </div>
+
+  <!-- WebGL Background Canvas -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Interactive Background Mouse Follow Blob -->
+  <div class="cursor-ambient-blob" id="ambient-blob"></div>
+
+  <!-- Floating 3D Node Icons (Tracked in 3D Space) -->
+  <div id="3d-icons-container" class="icons-3d-wrapper">
+    <div id="3d-icon-about" class="node-icon-3d"><i class="fa-solid fa-person-raising-hand"></i></div>
+    <div id="3d-icon-education" class="node-icon-3d"><i class="fa-solid fa-graduation-cap"></i></div>
+    <div id="3d-icon-projects" class="node-icon-3d"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+    <div id="3d-icon-certifications" class="node-icon-3d"><i class="fa-solid fa-list-ul"></i></div>
+    <div id="3d-icon-skills" class="node-icon-3d"><i class="fa-solid fa-sliders"></i></div>
+  </div>
+
+  <!-- Interactive Custom Cursor -->
+  <div id="custom-cursor-ring" class="cursor-ring"></div>
+
+  <!-- Minimal Navigation Header -->
+  <header class="main-header">
+    <div class="logo" id="logo-nav">AYUSH CHOUDHARY</div>
+    <nav class="nav-links">
+      <a href="#about" data-target="about" class="nav-item active"><i class="fa-solid fa-person-raising-hand"></i> About</a>
+      <a href="#education" data-target="education" class="nav-item"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+      <a href="#projects" data-target="projects" class="nav-item"><i class="fa-solid fa-screwdriver-wrench"></i> Projects</a>
+      <a href="#certifications" data-target="certifications" class="nav-item"><i class="fa-solid fa-list-ul"></i> Certifications</a>
+      <a href="#skills" data-target="skills" class="nav-item"><i class="fa-solid fa-sliders"></i> Skills</a>
+    </nav>
+    <div class="mobile-nav-toggle" id="mobile-toggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Telemetry Navigation Info -->
+  <div class="telemetry-box">
+    <div class="telemetry-item instruction">
+      <i class="fa-solid fa-circle-info"></i> Click icons or navigate menu to explore. Scroll to zoom.
+    </div>
+  </div>
+
+  <!-- MAIN OVERLAYS CONTAINER -->
+  <main class="overlays-container">
+
+    <!-- ABOUT CARD -->
+    <section id="card-about" class="glass-card active">
+      <button class="close-card-btn" aria-label="Close panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="card-header">
+        <span class="section-tag">01 // ABOUT</span>
+        <h2><i class="fa-solid fa-person-raising-hand normal-icon-header card-about-icon"></i> About</h2>
+      </div>
+      <div class="card-content">
+        <p class="summary-text">
+          A highly motivated and detail-oriented computer science engineer with a solid grounding in programming, data structures, and software development. Driven by a passion for technology, artificial intelligence, and cloud systems, with a focus on leveraging academic expertise to solve real-world problems.
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-envelope normal-icon"></i>
+            <span class="contact-value">
+              <a href="mailto:ayushchoudhary.work2027@gmail.com">ayushchoudhary.work2027@gmail.com</a>
+              <button class="copy-btn" data-copy="ayushchoudhary.work2027@gmail.com" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
+            </span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone normal-icon"></i>
+            <span class="contact-value">
+              <a href="tel:+916399338922">+91 63993 38922</a>
+              <button class="copy-btn" data-copy="6399338922" title="Copy Phone"><i class="fa-regular fa-copy"></i></button>
+            </span>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot normal-icon"></i>
+            <span class="contact-value">Chandigarh, India</span>
+          </li>
+        </ul>
+
+        <div class="content-block">
+          <h3>Professional Summary</h3>
+          <p>
+            Demonstrates outstanding skills in problem-solving, clear communication, and effective teamwork. Keen to contribute and make a meaningful impact on cutting-edge engineering and artificial intelligence projects within dynamic tech environments.
+          </p>
+        </div>
+
+        <div class="content-block flex-split">
+          <div>
+            <h3>Languages</h3>
+            <ul class="styled-list">
+              <li>English (Professional)</li>
+              <li>Hindi (Native)</li>
+              <li>Punjabi (Conversational)</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Interests</h3>
+            <div class="hobby-tags">
+              <span class="hobby-tag">Gaming</span>
+              <span class="hobby-tag">Weightlifting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION CARD -->
+    <section id="card-education" class="glass-card">
+      <button class="close-card-btn" aria-label="Close panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="card-header">
+        <span class="section-tag">02 // EDUCATION</span>
+        <h2><i class="fa-solid fa-graduation-cap normal-icon-header card-education-icon"></i> Education</h2>
+      </div>
+      <div class="card-content">
+        <div class="timeline">
+          
+          <!-- B.Tech -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 - 2027</div>
+            <div class="timeline-body">
+              <h4>B.Tech in Computer Science Engineering</h4>
+              <p class="timeline-institution">Chandigarh Group of Colleges, Landran</p>
+              <div class="institution-details">
+                <span class="badge"><i class="fa-solid fa-star normal-icon"></i> CGPA: 7.02</span>
+              </div>
+              <p class="timeline-desc">
+                Focusing on core computer science subjects, including Data Structures, Algorithms, Operating Systems, Database Management Systems, and Software Engineering.
+              </p>
+            </div>
+          </div>
+
+          <!-- Intermediate -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2022 - 2023</div>
+            <div class="timeline-body">
+              <h4>Intermediate (Grade XII - CBSE)</h4>
+              <p class="timeline-institution">Government Model Senior Secondary School, Sector-33 D, Chandigarh</p>
+              <p class="timeline-desc">
+                Completed secondary education with a science focus, studying Physics, Chemistry, Mathematics, and Computer Science.
+              </p>
+            </div>
+          </div>
+
+          <!-- Matriculation -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2020 - 2021</div>
+            <div class="timeline-body">
+              <h4>Matriculation (Grade X - CBSE)</h4>
+              <p class="timeline-institution">Government Model Senior Secondary School, Sector-33 D, Chandigarh</p>
+              <p class="timeline-desc">
+                Acquired secondary school foundations in science, mathematics, and social studies.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS CARD -->
+    <section id="card-projects" class="glass-card">
+      <button class="close-card-btn" aria-label="Close panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="card-header">
+        <span class="section-tag">03 // PROJECTS</span>
+        <h2><i class="fa-solid fa-screwdriver-wrench normal-icon-header card-projects-icon"></i> Projects</h2>
+      </div>
+      <div class="card-content">
+        <div class="project-box">
+          <div class="project-header-minimal">
+            <h4>Predictive Loan Approval Automation System</h4>
+            <span class="project-meta">Training Project | Individual | 1 Month</span>
+          </div>
+          <div class="project-body">
+            <p class="project-desc">
+              Developed a predictive machine learning model to automate credit risk assessment and predict loan approval decisions based on user financial profiles.
+            </p>
+            
+            <ul class="project-info-list">
+              <li><i class="fa-solid fa-building normal-icon"></i> <strong>Host:</strong> Duralon</li>
+              <li><i class="fa-solid fa-window-maximize normal-icon"></i> <strong>Environment:</strong> Windows OS</li>
+            </ul>
+
+            <div class="tech-stack-container">
+              <h5>Tools & Technologies:</h5>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Scikit-learn</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">NumPy</span>
+              </div>
+            </div>
+
+            <div class="content-block">
+              <h5>Key Deliverables:</h5>
+              <ul class="styled-list">
+                <li>Completed a comprehensive Machine Learning training course focused on practical Python implementations.</li>
+                <li>Conducted Exploratory Data Analysis (EDA) to resolve data distribution skews and handle missing values.</li>
+                <li>Built, evaluated, and tuned classification models (Random Forest, Logistic Regression) to deliver highly accurate loan approval predictions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS CARD -->
+    <section id="card-certifications" class="glass-card">
+      <button class="close-card-btn" aria-label="Close panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="card-header">
+        <span class="section-tag">04 // CERTIFICATIONS</span>
+        <h2><i class="fa-solid fa-list-ul normal-icon-header card-certifications-icon"></i> Certifications</h2>
+      </div>
+      <div class="card-content">
+        <div class="certs-list">
+          
+          <!-- AWS Generative AI -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>AWS Academy Graduate - Generative AI Foundations</h4>
+              <p>12 Hours | Oct 08, 2025 | <a href="https://www.credly.com/badges/d914426f-1f62-447c-8f88-c34bc99069e6" target="_blank" class="cert-link-inline">Verify Credly <i class="fa-solid fa-arrow-up-right-from-square size-small"></i></a></p>
+            </div>
+          </div>
+
+          <!-- Anthropic Claude 101 -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>Anthropic - Claude 101</h4>
+              <p>Completion Certificate | Verified</p>
+            </div>
+          </div>
+
+          <!-- IBM AI Fundamentals -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>IBM SkillsBuild - AI Fundamentals: Foundations for AI</h4>
+              <p>Jun 03, 2026 | <a href="https://www.credly.com/go/T4MeQ872" target="_blank" class="cert-link-inline">Verify Credly <i class="fa-solid fa-arrow-up-right-from-square size-small"></i></a></p>
+            </div>
+          </div>
+
+          <!-- AWS Cloud Security -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>AWS Academy Graduate - Cloud Security Foundations</h4>
+              <p>20 Hours | Aug 04, 2024 | <a href="https://www.credly.com/go/OBb7IVPV" target="_blank" class="cert-link-inline">Verify Credly <i class="fa-solid fa-arrow-up-right-from-square size-small"></i></a></p>
+            </div>
+          </div>
+
+          <!-- ISRO IIRS -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>ISRO IIRS - AI/ML for Geodata Analysis</h4>
+              <p>7.5 Hours | Sep 08, 2024 | <a href="https://isrolms.iirs.gov.in/mod/customcert/verify_certificate.php?contextid=1049408" target="_blank" class="cert-link-inline">Verify (UID: 317IXOTh3E) <i class="fa-solid fa-arrow-up-right-from-square size-small"></i></a></p>
+            </div>
+          </div>
+
+          <!-- Microsoft GenAIOps -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>Microsoft - GenAIOps Certified</h4>
+              <p>LLM Operations & AI Systems</p>
+            </div>
+          </div>
+
+          <!-- AWS Cloud Computing -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>AWS - Certified in Cloud Computing</h4>
+              <p>Infrastructure & Cloud Technology</p>
+            </div>
+          </div>
+
+          <!-- ML using Python -->
+          <div class="cert-row">
+            <i class="fa-solid fa-certificate normal-icon"></i>
+            <div class="cert-details">
+              <h4>Machine Learning - ML using Python</h4>
+              <p>Algorithmic Core & Python Ecosystem</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS CARD -->
+    <section id="card-skills" class="glass-card">
+      <button class="close-card-btn" aria-label="Close panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="card-header">
+        <span class="section-tag">05 // SKILLS</span>
+        <h2><i class="fa-solid fa-sliders normal-icon-header card-skills-icon"></i> Skills</h2>
+      </div>
+      <div class="card-content">
+        <div class="tabs-container">
+          <div class="tab-headers">
+            <button class="tab-btn active" data-tab="tab-skills">Skills</button>
+            <button class="tab-btn" data-tab="tab-achievements">Achievements</button>
+          </div>
+          <div class="tab-contents">
+            
+            <!-- Skills Tab -->
+            <div id="tab-skills" class="tab-panel active">
+              <div class="skills-block">
+                <h4>Languages & Core Tech</h4>
+                <div class="skills-grid">
+                  <div class="skill-bar-item">
+                    <div class="skill-info">
+                      <span>C / C++</span>
+                    </div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 85%"></div></div>
+                  </div>
+                  <div class="skill-bar-item">
+                    <div class="skill-info">
+                      <span>Python</span>
+                    </div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%"></div></div>
+                  </div>
+                  <div class="skill-bar-item">
+                    <div class="skill-info">
+                      <span>HTML5 / CSS3</span>
+                    </div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 75%"></div></div>
+                  </div>
+                  <div class="skill-bar-item">
+                    <div class="skill-info">
+                      <span>JavaScript</span>
+                    </div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 70%"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skills-block mt-4">
+                <h4>Libraries & Data Tools</h4>
+                <div class="tag-cloud">
+                  <span class="cloud-tag">Scikit-Learn</span>
+                  <span class="cloud-tag">Pandas</span>
+                  <span class="cloud-tag">NumPy</span>
+                  <span class="cloud-tag">Matplotlib</span>
+                  <span class="cloud-tag">LLM Orchestration</span>
+                  <span class="cloud-tag">Three.js</span>
+                  <span class="cloud-tag">Git</span>
+                </div>
+              </div>
+
+              <div class="skills-block mt-4">
+                <h4>Interpersonal & Core Competencies</h4>
+                <div class="tag-cloud">
+                  <span class="cloud-tag">Team Leadership</span>
+                  <span class="cloud-tag">Coordination</span>
+                  <span class="cloud-tag">Analytical Thinking</span>
+                  <span class="cloud-tag">Decision Making</span>
+                  <span class="cloud-tag">Problem Solving</span>
+                  <span class="cloud-tag">Software Engineering</span>
+                  <span class="cloud-tag">Operating Systems</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Achievements Tab -->
+            <div id="tab-achievements" class="tab-panel">
+              <div class="achievements-section">
+                <h4>Academic & Technical Achievements</h4>
+                <div class="achievement-list">
+                  <div class="achievement-item-minimal">
+                    <h5>Secured 4th position in TechTussle</h5>
+                    <p>Organized by the Chandigarh Engineering College (CEC) department.</p>
+                  </div>
+                  <div class="achievement-item-minimal">
+                    <h5>Secured 5th position in Technical Quiz (Nexus)</h5>
+                    <p>Organized by the CEC department.</p>
+                  </div>
+                </div>
+
+                <h4 class="mt-4">Co-Curricular Achievements</h4>
+                <div class="achievement-list">
+                  <div class="achievement-item-minimal">
+                    <h5>Secured 1st position in Bottle Flip Challenge</h5>
+                  </div>
+                  <div class="achievement-item-minimal">
+                    <h5>Secured 4th position in Scribble Contest</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Orbit Control Prompt -->
+  <div class="interactivity-overlay" id="interactivity-prompt">
+    <div class="prompt-content">
+      <p>Interact with the 3D space to explore the portfolio constellation</p>
+      <button class="dismiss-prompt-btn" id="start-exploration">Start</button>
+    </div>
+  </div>
+
+  <!-- Vite Script Entry -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
