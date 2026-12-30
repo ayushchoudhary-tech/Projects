@@ -1,0 +1,31 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+#
+# This repo holds several projects, so the app is NOT at the repo root. Rather
+# than rely on Render's "Root Directory" setting (the folder name contains a
+# space and an apostrophe, which is a bad thing to hand to a path parser), the
+# commands below cd into it with explicit quoting.
+#
+# Deploy: Render → New → Blueprint → pick this repo → Apply.
+services:
+  - type: web
+    name: officers-buddy
+    runtime: node
+    plan: free
+    region: singapore # closest Render region to the app's users
+    # `npm ci` on its own would skip devDependencies, because Render sets
+    # NODE_ENV=production — but typescript and tailwind are devDependencies and
+    # the Next build needs them. --include=dev forces them in.
+    buildCommand: cd "officer 's buddy" && npm ci --include=dev && npm run build
+    # `next start` binds 0.0.0.0 and reads Render's $PORT, so no flags needed.
+    startCommand: cd "officer 's buddy" && npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      # The SSB mock interview calls Claude when this is set and falls back to
+      # the PIQ-derived scripted engine when it is absent, so the demo deploys
+      # and works with no key at all. Set it in the Render dashboard to enable
+      # the model-driven interviewer.
+      - key: ANTHROPIC_API_KEY
+        sync: false

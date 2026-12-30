@@ -1,0 +1,353 @@
+{
+  "$schema_note": "SSB mock module (Loop 5). This config carries a PROVENANCE TIER on every fact, because the Services publish the shape of SSB testing but not its stopwatch. provenance 'official' = stated on an official recruiting host (source_url required, same allowlist as eligibility-rules.json). provenance 'convention' = the widely-reported practice used by coaching material and candidate accounts, which the Services do NOT publish; these carry convention_note and are labelled in the UI so a candidate never mistakes a rehearsal timing for a published rule. Verified 2026-08-28 against joinindianarmy.nic.in call-up instructions and the careerairforce.gov.in AFSB testing page: both describe Stage I / Stage II and name the tests, and neither states per-test durations, the individual GTO task names, or the OLQ list. Nothing here is a guess presented as a rule.",
+  "stages": [
+    {
+      "id": "screening",
+      "name": "Stage I — Screening",
+      "day": "Day 1",
+      "provenance": "official",
+      "source_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/downloads/COMMON_INST.pdf",
+      "source_quote": "Stage I testing commences at 06:30AM on the first day and comprises of an Intelligence Test and a Picture Perception and Discussion Test (PPDT). In case of rejection in Stage I, candidates are returned from the Selection Centre in the afternoon of the same day.",
+      "last_verified": "2026-08-28",
+      "description": "A screening test. Candidates who do not clear it are returned the same afternoon.",
+      "tests": ["oir", "ppdt"]
+    },
+    {
+      "id": "psychology",
+      "name": "Stage II — Psychological Tests",
+      "day": "Day 2",
+      "provenance": "official",
+      "source_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/downloads/COMMON_INST.pdf",
+      "source_quote": "Stage II tests comprise of Psychological Tests, Group Test I & II and Interview for the next four days.",
+      "last_verified": "2026-08-28",
+      "description": "Written tests administered by a psychologist.",
+      "tests": ["tat", "wat", "srt", "self-description"]
+    },
+    {
+      "id": "gto",
+      "name": "Stage II — Group Testing (GTO)",
+      "day": "Days 3–4",
+      "provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "Stage I qualified candidates undergo following tests as part of Stage II testing during next three to four days: Psychological Tests, Group Testing Officer Test and Interview before Board Conference is conducted.",
+      "last_verified": "2026-08-28",
+      "description": "Outdoor and indoor group tasks assessed by a Group Testing Officer. These are physical, group activities that an app cannot simulate — this module treats them as guided planning and reflection only.",
+      "tests": ["gto-tasks"]
+    },
+    {
+      "id": "interview",
+      "name": "Stage II — Personal Interview",
+      "day": "Days 2–4",
+      "provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "Stage-II, which involves Psychological Test, Group Testing Officer Test and Interview before Board Conference is conducted.",
+      "last_verified": "2026-08-28",
+      "description": "A personal interview by an Interviewing Officer, drawing heavily on the candidate's own Personal Information Questionnaire.",
+      "tests": ["personal-interview"]
+    },
+    {
+      "id": "conference",
+      "name": "Board Conference",
+      "day": "Day 5",
+      "provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "Group Testing Officer Test and Interview before Board Conference is conducted.",
+      "last_verified": "2026-08-28",
+      "description": "The full board discusses each candidate and reaches a decision. Assessors are present; no app can reproduce that judgement.",
+      "tests": ["conference"]
+    }
+  ],
+  "tests": [
+    {
+      "id": "oir",
+      "name": "Officer Intelligence Rating (OIR)",
+      "stage": "screening",
+      "name_provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "Officer Intelligence Rating Test along with Picture Perception and discussion test will be conducted on the first day.",
+      "last_verified": "2026-08-28",
+      "description": "Verbal and non-verbal reasoning, taken under time pressure.",
+      "timing": {
+        "provenance": "convention",
+        "items": 40,
+        "total_seconds": 1800,
+        "per_item_seconds": null,
+        "convention_note": "The Services do not publish the OIR item count or duration. Two booklets of roughly 40–50 questions in about 17 minutes each are widely reported; this module uses 40 items in 30 minutes as a rehearsal setting."
+      }
+    },
+    {
+      "id": "ppdt",
+      "name": "Picture Perception and Discussion Test (PPDT)",
+      "stage": "screening",
+      "name_provenance": "official",
+      "source_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/downloads/COMMON_INST.pdf",
+      "source_quote": "an Intelligence Test and a Picture Perception and Discussion Test (PPDT)",
+      "last_verified": "2026-08-28",
+      "description": "A hazy picture is shown briefly; the candidate writes a story, then narrates it and takes part in a group discussion.",
+      "timing": {
+        "provenance": "convention",
+        "view_seconds": 30,
+        "write_seconds": 240,
+        "narration_seconds": 60,
+        "discussion_seconds": 900,
+        "convention_note": "30 seconds to view, 4 minutes to write and about a minute to narrate are the widely-reported timings. They are not published by the Services."
+      }
+    },
+    {
+      "id": "tat",
+      "name": "Thematic Apperception Test (TAT)",
+      "stage": "psychology",
+      "name_provenance": "convention",
+      "description": "A sequence of pictures, each shown briefly, with a story written about each. The last slide is traditionally blank.",
+      "timing": {
+        "provenance": "convention",
+        "plates": 12,
+        "blank_plate": true,
+        "view_seconds": 30,
+        "write_seconds": 240,
+        "convention_note": "11 pictures plus one blank slide, 30 seconds to view and 4 minutes to write, is the widely-reported format. The Services publish neither the plate count nor the timing."
+      }
+    },
+    {
+      "id": "wat",
+      "name": "Word Association Test (WAT)",
+      "stage": "psychology",
+      "name_provenance": "convention",
+      "description": "Words are shown one at a time; the candidate writes the first response that comes to mind.",
+      "timing": {
+        "provenance": "convention",
+        "words": 60,
+        "per_item_seconds": 15,
+        "convention_note": "60 words at 15 seconds each is the widely-reported format. Not published by the Services."
+      }
+    },
+    {
+      "id": "srt",
+      "name": "Situation Reaction Test (SRT)",
+      "stage": "psychology",
+      "name_provenance": "convention",
+      "description": "A booklet of everyday and pressured situations, each needing a brief written reaction.",
+      "timing": {
+        "provenance": "convention",
+        "situations": 60,
+        "total_seconds": 1800,
+        "per_item_seconds": null,
+        "convention_note": "60 situations in 30 minutes is the widely-reported format. Not published by the Services."
+      }
+    },
+    {
+      "id": "self-description",
+      "name": "Self Description (SD)",
+      "stage": "psychology",
+      "name_provenance": "convention",
+      "description": "Written self-appraisal covering how others see the candidate and how the candidate sees themself.",
+      "timing": {
+        "provenance": "convention",
+        "prompts": 5,
+        "total_seconds": 900,
+        "convention_note": "Five prompts in about 15 minutes is the widely-reported format. Not published by the Services."
+      }
+    },
+    {
+      "id": "gto-tasks",
+      "name": "Group Testing Officer tasks",
+      "stage": "gto",
+      "name_provenance": "official",
+      "source_url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/downloads/COMMON_INST.pdf",
+      "source_quote": "Group Test I & II",
+      "last_verified": "2026-08-28",
+      "description": "Indoor and outdoor group tasks. Physical and group performance cannot be simulated in an app.",
+      "timing": { "provenance": "convention", "convention_note": "Individual task durations are not published." }
+    },
+    {
+      "id": "personal-interview",
+      "name": "Personal Interview",
+      "stage": "interview",
+      "name_provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "Psychological Test, Group Testing Officer Test and Interview before Board Conference",
+      "last_verified": "2026-08-28",
+      "description": "A conversational interview built largely on the candidate's own PIQ answers.",
+      "timing": {
+        "provenance": "convention",
+        "total_seconds": 2700,
+        "convention_note": "Interviews commonly run 40 minutes to well over an hour. No official duration is published."
+      }
+    },
+    {
+      "id": "conference",
+      "name": "Board Conference",
+      "stage": "conference",
+      "name_provenance": "official",
+      "source_url": "https://careerairforce.gov.in/air-force-selection-board-afsb-testing",
+      "source_quote": "before Board Conference is conducted",
+      "last_verified": "2026-08-28",
+      "description": "The board's collective decision. This module produces practice feedback only and never a recommendation.",
+      "timing": { "provenance": "convention", "convention_note": "Per-candidate conference time is not published." }
+    }
+  ],
+  "gto_tasks": {
+    "provenance": "convention",
+    "convention_note": "Official sources name 'Group Test I & II' and the Group Testing Officer but do not enumerate the individual tasks. The list below is the widely-reported set, included so a candidate can prepare for the shape of each task. Treat the names, order and any timings as convention, not as a published schedule.",
+    "tasks": [
+      {
+        "id": "gd",
+        "name": "Group Discussion (GD)",
+        "kind": "discussion",
+        "physical": false,
+        "description": "Two informal discussions on current or social topics. No leader is appointed and no conclusion is demanded.",
+        "prepare": "Build a habit of entering early with a clear point, conceding good arguments, and bringing a drifting group back to the topic.",
+        "reflection_prompts": [
+          "Did you enter the discussion in the first minute, and what did you open with?",
+          "Name one point someone else made that you built on rather than talked over.",
+          "When the group drifted, what did you do?"
+        ]
+      },
+      {
+        "id": "gpe",
+        "name": "Group Planning Exercise (GPE)",
+        "kind": "planning",
+        "physical": false,
+        "description": "A model with a narrated problem: several simultaneous difficulties, limited resources and a time limit. Each candidate writes an individual solution, then the group agrees a common plan.",
+        "prepare": "Practise ordering problems by urgency, allotting people and vehicles explicitly, and stating a timeline.",
+        "reflection_prompts": [
+          "Which problem did you treat as most urgent, and why that one first?",
+          "How did you divide the available people and resources?",
+          "What did your written plan leave unresolved?"
+        ]
+      },
+      {
+        "id": "pgt",
+        "name": "Progressive Group Task (PGT)",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "The group crosses a series of progressively harder obstacles with a plank, rope and load, observing rules about out-of-bounds areas and colour-coded structures.",
+        "prepare": "Learn the standard rules and helping-material constraints so you spend your attention on the crossing, not the rules.",
+        "reflection_prompts": [
+          "Where did you contribute a workable idea, and where did you follow someone else's?",
+          "Did you physically help at the obstacle or mainly direct from behind?",
+          "Which rule did the group come closest to breaking?"
+        ]
+      },
+      {
+        "id": "hgt",
+        "name": "Half Group Task (HGT)",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "The same idea as the PGT with the group split in half, giving quieter candidates more room to be seen.",
+        "prepare": "This is the task where a candidate who was crowded out earlier can visibly contribute.",
+        "reflection_prompts": [
+          "With fewer people, did your contribution rise or stay the same?",
+          "What did you do differently from the full-group task?"
+        ]
+      },
+      {
+        "id": "lecturette",
+        "name": "Lecturette",
+        "kind": "speaking",
+        "physical": false,
+        "description": "A short individual talk on a topic chosen from a card, after brief preparation.",
+        "prepare": "Rehearse a three-part structure — what it is, why it matters, what should be done — that fits any topic.",
+        "reflection_prompts": [
+          "Did you speak for the full time without drying up?",
+          "What structure did you use, and did you signal it out loud?",
+          "Which topic on the card did you avoid, and why?"
+        ]
+      },
+      {
+        "id": "command-task",
+        "name": "Command Task",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "The candidate is made commander, chooses subordinates and directs them across an obstacle while the GTO questions the plan.",
+        "prepare": "Practise briefing a plan in one or two clear sentences and changing it out loud when it fails.",
+        "reflection_prompts": [
+          "Whom did you pick as subordinates, and on what basis?",
+          "How clearly did you brief them before starting?",
+          "When the GTO challenged your plan, did you defend it or adapt it?"
+        ]
+      },
+      {
+        "id": "snake-race",
+        "name": "Group Obstacle Race (Snake Race)",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "Teams carry a rolled tent load over a set of obstacles, competing against other groups.",
+        "prepare": "This one rewards visible physical effort and staying with the load rather than running ahead of it.",
+        "reflection_prompts": [
+          "Did you carry your share of the load the whole way?",
+          "How did you behave when your team fell behind?"
+        ]
+      },
+      {
+        "id": "individual-obstacles",
+        "name": "Individual Obstacles",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "A set of individually attempted obstacles, each carrying a number, taken against the clock.",
+        "prepare": "General fitness and a decision on how you will pace yourself across the set.",
+        "reflection_prompts": [
+          "How many obstacles did you attempt, and did you pace or sprint?",
+          "Which obstacle did you skip, and was that judgement or fear?"
+        ]
+      },
+      {
+        "id": "fgt",
+        "name": "Final Group Task (FGT)",
+        "kind": "obstacle",
+        "physical": true,
+        "description": "One last full-group obstacle, similar to the PGT, closing the GTO series.",
+        "prepare": "Groups are tired by this point; steadiness counts for more than novelty.",
+        "reflection_prompts": [
+          "By this stage, were you still contributing or coasting?",
+          "What would you do differently across the whole GTO series?"
+        ]
+      }
+    ]
+  },
+  "olq": {
+    "provenance": "convention",
+    "convention_note": "The fifteen Officer Like Qualities grouped into four factors are attributed to the Defence Institute of Psychological Research and are universally used in SSB preparation, but they are not published on an official recruiting host. They are used here as a vocabulary for developmental feedback, not as a scoring rubric the Services would recognise.",
+    "factors": [
+      {
+        "id": "planning-organising",
+        "name": "Factor I — Planning and Organising",
+        "qualities": [
+          { "id": "effective-intelligence", "name": "Effective Intelligence", "description": "Turning what you know into a workable answer to a practical problem." },
+          { "id": "reasoning-ability", "name": "Reasoning Ability", "description": "Thinking logically from the facts you have to the conclusion they support." },
+          { "id": "organising-ability", "name": "Organising Ability", "description": "Arranging people, time and material so a plan can actually run." },
+          { "id": "power-of-expression", "name": "Power of Expression", "description": "Saying what you mean clearly enough that others can act on it." }
+        ]
+      },
+      {
+        "id": "social-adjustment",
+        "name": "Factor II — Social Adjustment",
+        "qualities": [
+          { "id": "social-adaptability", "name": "Social Adaptability", "description": "Fitting into unfamiliar groups and settings without friction." },
+          { "id": "cooperation", "name": "Cooperation", "description": "Working with the group's aim rather than around it." },
+          { "id": "sense-of-responsibility", "name": "Sense of Responsibility", "description": "Doing what the situation requires without being told to." }
+        ]
+      },
+      {
+        "id": "social-effectiveness",
+        "name": "Factor III — Social Effectiveness",
+        "qualities": [
+          { "id": "initiative", "name": "Initiative", "description": "Starting the right thing first, without waiting for permission." },
+          { "id": "self-confidence", "name": "Self Confidence", "description": "Facing an unfamiliar or hostile situation without losing your footing." },
+          { "id": "speed-of-decision", "name": "Speed of Decision", "description": "Choosing quickly and soundly when waiting costs more than deciding." },
+          { "id": "ability-to-influence", "name": "Ability to Influence the Group", "description": "Bringing others round to a course of action they then own." },
+          { "id": "liveliness", "name": "Liveliness", "description": "Keeping your own and the group's spirits up under strain." }
+        ]
+      },
+      {
+        "id": "dynamic",
+        "name": "Factor IV — Dynamic",
+        "qualities": [
+          { "id": "determination", "name": "Determination", "description": "Staying with a difficult aim after the first attempt fails." },
+          { "id": "courage", "name": "Courage", "description": "Taking considered risk, physical or moral, with knowledge of the cost." },
+          { "id": "stamina", "name": "Stamina", "description": "Holding performance steady through sustained physical and mental load." }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,821 @@
+{
+  "$schema_note": "Structured syllabus per exam family: papers -> subjects -> topics (weightage where the notification publishes one). source_section cites the notification PDF section the transcription came from. last_verified is maintained via scripts/verify-data.mjs — run `node scripts/verify-data.mjs --list` to see staleness and `--mark <id>` after manually re-checking a source.",
+  "syllabi": [
+    {
+      "id": "nda",
+      "exam": "UPSC NDA & NA — Written Examination",
+      "applies_to_rule_ids": ["nda-2-2026-army", "nda-2-2026-af-navy"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "NDA & NA (II) 2026 Notification — Appendix-I: Part A (Scheme of Examination) and Part B (Syllabus of the Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "Transcribed from the standard UPSC NDA syllabus appendix (stable across cycles), cross-checked via secondary reporting on 2026-07-11; re-verify against the current notification PDF each cycle.",
+      "selection_note": "Written exam 900 marks + SSB Interview 900 marks. Both papers objective, bilingual.",
+      "papers": [
+        {
+          "name": "Paper I — Mathematics",
+          "marks": 300,
+          "questions": 120,
+          "duration_minutes": 150,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer (0.83 marks)",
+          "standard": "Class 11–12 level",
+          "subjects": [
+            {
+              "name": "Algebra",
+              "topics": [
+                "Concept of set, operations on sets, Venn diagrams",
+                "De Morgan laws, Cartesian product, relation, equivalence relation",
+                "Real numbers, representation on a line",
+                "Complex numbers — basic properties, modulus, argument, cube roots of unity",
+                "Binary system of numbers, conversion decimal ↔ binary",
+                "Arithmetic, geometric and harmonic progressions",
+                "Quadratic equations with real coefficients",
+                "Linear inequations of two variables by graphs",
+                "Permutation and combination",
+                "Binomial theorem and its applications",
+                "Logarithms and their applications"
+              ]
+            },
+            {
+              "name": "Matrices and Determinants",
+              "topics": [
+                "Types of matrices, operations on matrices",
+                "Determinant of a matrix, basic properties of determinants",
+                "Adjoint and inverse of a square matrix",
+                "Solution of a system of linear equations — Cramer's rule and matrix method"
+              ]
+            },
+            {
+              "name": "Trigonometry",
+              "topics": [
+                "Angles and their measures in degrees and radians",
+                "Trigonometrical ratios and identities",
+                "Sum and difference formulae, multiple and sub-multiple angles",
+                "Inverse trigonometric functions",
+                "Applications — height and distance, properties of triangles"
+              ]
+            },
+            {
+              "name": "Analytical Geometry (2D and 3D)",
+              "topics": [
+                "Rectangular Cartesian coordinate system, distance formula",
+                "Equation of a line in various forms, angle between two lines",
+                "Distance of a point from a line",
+                "Equation of a circle in standard and general form",
+                "Standard forms of parabola, ellipse and hyperbola; eccentricity and axis",
+                "Point in a 3D space, distance between two points",
+                "Direction cosines and direction ratios",
+                "Equation of a plane and a line in various forms, angle between two lines/planes",
+                "Equation of a sphere"
+              ]
+            },
+            {
+              "name": "Differential Calculus",
+              "topics": [
+                "Concept of a real-valued function — domain, range, graph",
+                "Composite, one-to-one, onto and inverse functions",
+                "Notion of limit, standard limits, continuity of functions",
+                "Derivative — geometrical and physical interpretation",
+                "Derivatives of sum, product, quotient, composite function",
+                "Second-order derivatives",
+                "Increasing and decreasing functions",
+                "Application of derivatives in problems of maxima and minima"
+              ]
+            },
+            {
+              "name": "Integral Calculus and Differential Equations",
+              "topics": [
+                "Integration as inverse of differentiation",
+                "Integration by substitution and by parts",
+                "Standard integrals — algebraic, trigonometric, exponential, hyperbolic",
+                "Definite integrals — determination of areas of plane regions",
+                "Definition of order and degree of a differential equation",
+                "Solution of first-order first-degree differential equations",
+                "Applications — growth and decay problems"
+              ]
+            },
+            {
+              "name": "Vector Algebra",
+              "topics": [
+                "Vectors in two and three dimensions, magnitude and direction",
+                "Unit and null vectors, addition, scalar multiplication",
+                "Scalar (dot) product and vector (cross) product",
+                "Applications — work done by a force, moment of a force"
+              ]
+            },
+            {
+              "name": "Statistics and Probability",
+              "topics": [
+                "Classification of data, frequency distribution, cumulative frequency",
+                "Graphical representation — histogram, pie chart, frequency polygon",
+                "Measures of central tendency — mean, median, mode",
+                "Variance and standard deviation, correlation and regression",
+                "Random experiment, outcomes, sample space, events",
+                "Union and intersection of events, complementary events",
+                "Conditional probability, Bayes' theorem — simple problems",
+                "Binomial distribution, random variable as function on sample space"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper II — General Ability Test (GAT)",
+          "marks": 600,
+          "questions": 150,
+          "duration_minutes": 150,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer (1.33 marks)",
+          "subjects": [
+            {
+              "name": "Part A — English",
+              "weightage": "200 of 600 marks",
+              "topics": [
+                "Grammar and usage",
+                "Vocabulary",
+                "Comprehension and cohesion in extended text"
+              ]
+            },
+            {
+              "name": "Part B §A — Physics",
+              "weightage": "25% of GK (100 of 400 marks)",
+              "topics": [
+                "Physical properties and states of matter, mass, weight, volume, density, specific gravity, Archimedes' principle, pressure barometer",
+                "Motion of objects, velocity and acceleration, Newton's laws of motion, force and momentum, parallelogram of forces, stability and equilibrium, gravitation",
+                "Work, power and energy",
+                "Effects of heat, measurement of temperature and heat, change of state and latent heat, modes of transference of heat",
+                "Sound waves and their properties, simple musical instruments",
+                "Rectilinear propagation of light, reflection and refraction, spherical mirrors and lenses, human eye",
+                "Natural and artificial magnets, properties of a magnet, earth as a magnet",
+                "Static and current electricity, conductors and non-conductors, Ohm's law, simple electrical circuits, heating/lighting/magnetic effects of current, measurement of electrical power, primary and secondary cells, X-rays",
+                "Working of simple instruments — pendulum, pulleys, siphon, levers, balloon, pumps, hydrometer, pressure cooker, thermos flask, gramophone, telegraph, telephone, periscope, telescope, microscope, mariner's compass, lightning conductors, safety fuses"
+              ]
+            },
+            {
+              "name": "Part B §B — Chemistry",
+              "weightage": "15% of GK (60 of 400 marks)",
+              "topics": [
+                "Physical and chemical changes",
+                "Elements, mixtures and compounds, symbols, formulae, simple chemical equations, law of chemical combination",
+                "Properties of air and water",
+                "Preparation and properties of hydrogen, oxygen, nitrogen and carbon dioxide, oxidation and reduction",
+                "Acids, bases and salts",
+                "Carbon — different forms",
+                "Fertilizers — natural and artificial",
+                "Materials used in preparation of soap, glass, ink, paper, cement, paints, safety matches, gunpowder",
+                "Elementary ideas about structure of atom, atomic equivalent and molecular weights, valency"
+              ]
+            },
+            {
+              "name": "Part B §C — General Science",
+              "weightage": "10% of GK (40 of 400 marks)",
+              "topics": [
+                "Difference between living and non-living",
+                "Basis of life — cells, protoplasm and tissues",
+                "Growth and reproduction in plants and animals",
+                "Elementary knowledge of the human body and its important organs",
+                "Common epidemics — causes and prevention",
+                "Food — source of energy for man, constituents of food, balanced diet",
+                "The solar system — meteors and comets, eclipses",
+                "Achievements of eminent scientists"
+              ]
+            },
+            {
+              "name": "Part B §D — History, Freedom Movement etc.",
+              "weightage": "20% of GK (80 of 400 marks)",
+              "topics": [
+                "Broad survey of Indian history with emphasis on culture and civilisation",
+                "Freedom movement in India",
+                "Elementary study of Indian Constitution and administration",
+                "Elementary knowledge of five-year plans of India",
+                "Panchayati Raj, cooperatives and community development",
+                "Bhoodan, Sarvodaya, national integration and welfare state, basic teachings of Mahatma Gandhi",
+                "Forces shaping the modern world — Renaissance, exploration and discovery, American and French revolutions, Industrial Revolution, Russian Revolution",
+                "Impact of science and technology on society, concept of one world, United Nations, panchsheel, democracy, socialism and communism",
+                "Role of India in the present world"
+              ]
+            },
+            {
+              "name": "Part B §E — Geography",
+              "weightage": "20% of GK (80 of 400 marks)",
+              "topics": [
+                "The Earth — shape and size, latitudes and longitudes, concept of time, international date line",
+                "Movements of Earth and their effects",
+                "Origin of Earth, rocks and their classification, weathering — mechanical and chemical, earthquakes and volcanoes",
+                "Ocean currents and tides",
+                "Atmosphere and its composition, temperature and atmospheric pressure, planetary winds, cyclones and anticyclones, humidity, condensation and precipitation",
+                "Types of climate, major natural regions of the world",
+                "Regional geography of India — climate, natural vegetation, mineral and power resources, location and distribution of agricultural and industrial activities",
+                "Important sea ports and main sea, land and air routes of India",
+                "Main items of imports and exports of India"
+              ]
+            },
+            {
+              "name": "Part B §F — Current Events",
+              "weightage": "10% of GK (40 of 400 marks)",
+              "topics": [
+                "Knowledge of important events that have happened in India in recent years",
+                "Current important world events",
+                "Prominent personalities — Indian and international, including those connected with cultural activities and sports"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cds",
+      "exam": "UPSC CDS — Written Examination (IMA / INA / AFA)",
+      "applies_to_rule_ids": ["cds-2-2026-ima", "cds-2-2026-ina", "cds-2-2026-afa"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "CDS (II) 2026 Notification — Appendix-I: Part A (Scheme of Examination) and Part B (Standard and Syllabus of the Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "Transcribed from the standard UPSC CDS syllabus appendix (stable across cycles), cross-checked via secondary reporting on 2026-07-11; re-verify against the current notification PDF each cycle.",
+      "selection_note": "Written exam 300 marks (three papers of 100 each) + SSB Interview 300 marks. Elementary Mathematics is Class-10 standard; other papers are graduation standard.",
+      "papers": [
+        {
+          "name": "Paper 1 — English",
+          "marks": 100,
+          "questions": 120,
+          "duration_minutes": 120,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer",
+          "standard": "Graduation level",
+          "subjects": [
+            {
+              "name": "English Language",
+              "topics": [
+                "Reading comprehension",
+                "Spotting errors",
+                "Sentence arrangement / ordering of words in a sentence",
+                "Fill in the blanks",
+                "Synonyms and antonyms",
+                "Idioms and phrases",
+                "Word substitution and sentence improvement"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper 2 — General Knowledge",
+          "marks": 100,
+          "questions": 120,
+          "duration_minutes": 120,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer",
+          "subjects": [
+            {
+              "name": "General Knowledge",
+              "topics": [
+                "Current events and matters of everyday observation",
+                "History of India",
+                "Geography of a nature suitable for answering without special study",
+                "Indian polity and Constitution",
+                "Economy — basic awareness",
+                "Scientific aspects of everyday observation (Physics, Chemistry, Biology basics)",
+                "Defence-related awareness"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper 3 — Elementary Mathematics",
+          "marks": 100,
+          "questions": 100,
+          "duration_minutes": 120,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer",
+          "standard": "Matriculation (Class 10) level",
+          "subjects": [
+            {
+              "name": "Arithmetic",
+              "topics": [
+                "Number system — natural numbers, integers, rational and real numbers",
+                "Fundamental operations — addition, subtraction, multiplication, division, square roots, decimal fractions",
+                "Unitary method — time and distance, time and work, percentages",
+                "Applications to simple and compound interest, profit and loss, ratio and proportion, variation",
+                "Elementary Number Theory — division algorithm, prime and composite numbers, tests of divisibility by 2,3,4,5,9 and 11, multiples and factors, factorisation theorem, HCF and LCM, Euclidean algorithm, logarithms to base 10, laws of logarithms, use of logarithmic tables"
+              ]
+            },
+            {
+              "name": "Algebra",
+              "topics": [
+                "Basic operations, simple factors, remainder theorem, HCF, LCM",
+                "Theory of polynomials, solutions of quadratic equations, relation between roots and coefficients",
+                "Simultaneous linear equations in two unknowns — analytical and graphical solutions",
+                "Simultaneous linear inequations in two variables and their solutions",
+                "Practical problems leading to two simultaneous linear equations or inequations, or quadratic equations",
+                "Set language and set notation, rational expressions and conditional identities, laws of indices"
+              ]
+            },
+            {
+              "name": "Trigonometry",
+              "topics": [
+                "Sine ×, cosine ×, tangent × when 0° ≤ x ≤ 90°; values at x = 0°, 30°, 45°, 60°, 90°",
+                "Simple trigonometric identities",
+                "Use of trigonometric tables",
+                "Simple cases of heights and distances"
+              ]
+            },
+            {
+              "name": "Geometry",
+              "topics": [
+                "Lines and angles, plane and plane figures",
+                "Theorems on properties of angles at a point, parallel lines, sides and angles of a triangle",
+                "Congruency of triangles, similar triangles",
+                "Concurrence of medians and altitudes",
+                "Properties of angles, sides and diagonals of a parallelogram, rectangle and square",
+                "Circles and their properties including tangents and normals",
+                "Loci"
+              ]
+            },
+            {
+              "name": "Mensuration",
+              "topics": [
+                "Areas of squares, rectangles, parallelograms, triangle and circle",
+                "Areas of figures which can be split up into these figures (field book)",
+                "Surface area and volume of cuboids",
+                "Lateral surface and volume of right circular cones and cylinders",
+                "Surface area and volume of spheres"
+              ]
+            },
+            {
+              "name": "Statistics",
+              "topics": [
+                "Collection and tabulation of statistical data",
+                "Graphical representation — frequency polygons, histograms, bar charts, pie charts",
+                "Measures of central tendency"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cds-ota",
+      "exam": "UPSC CDS — Written Examination (OTA only)",
+      "applies_to_rule_ids": ["cds-2-2026-ota-men", "cds-2-2026-ota-women"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "CDS (II) 2026 Notification — Appendix-I: Part A (Scheme of Examination, OTA scheme) and Part B (Standard and Syllabus)",
+      "last_verified": "2026-07-11",
+      "verification_note": "OTA candidates take only English and General Knowledge (no Mathematics paper). Transcribed from the standard UPSC CDS syllabus appendix; re-verify against the current notification PDF each cycle.",
+      "selection_note": "Written exam 200 marks (two papers of 100 each) + SSB Interview 200 marks.",
+      "papers": [
+        {
+          "name": "Paper 1 — English",
+          "marks": 100,
+          "questions": 120,
+          "duration_minutes": 120,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer",
+          "standard": "Graduation level",
+          "subjects": [
+            {
+              "name": "English Language",
+              "topics": [
+                "Reading comprehension",
+                "Spotting errors",
+                "Sentence arrangement / ordering of words in a sentence",
+                "Fill in the blanks",
+                "Synonyms and antonyms",
+                "Idioms and phrases",
+                "Word substitution and sentence improvement"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper 2 — General Knowledge",
+          "marks": 100,
+          "questions": 120,
+          "duration_minutes": 120,
+          "negative_marking": "1/3 of the marks of the question deducted per wrong answer",
+          "subjects": [
+            {
+              "name": "General Knowledge",
+              "topics": [
+                "Current events and matters of everyday observation",
+                "History of India",
+                "Geography of a nature suitable for answering without special study",
+                "Indian polity and Constitution",
+                "Economy — basic awareness",
+                "Scientific aspects of everyday observation (Physics, Chemistry, Biology basics)",
+                "Defence-related awareness"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afcat",
+      "exam": "AFCAT — Online Test (all branches)",
+      "applies_to_rule_ids": [
+        "afcat-2-2026-flying",
+        "afcat-2-2026-ground-tech",
+        "afcat-2-2026-ground-nontech"
+      ],
+      "source_url": "https://careerairforce.gov.in/afcat-syllabus",
+      "source_section": "Official IAF 'AFCAT Syllabus' page (careerairforce.gov.in) and AFCAT 02/2026 notification — Scheme of Online Test",
+      "last_verified": "2026-07-11",
+      "verification_note": "Section list from the official IAF careerairforce.gov.in syllabus page; marks/marking cross-checked via secondary reporting of the AFCAT 02/2026 notification.",
+      "selection_note": "AFCAT: 100 questions, 300 marks, 2 hours, +3 per correct / −1 per wrong. Followed by AFSB testing.",
+      "papers": [
+        {
+          "name": "AFCAT Online Test",
+          "marks": 300,
+          "questions": 100,
+          "duration_minutes": 120,
+          "negative_marking": "1 mark deducted per wrong answer (each question carries 3 marks)",
+          "subjects": [
+            {
+              "name": "General Awareness",
+              "topics": [
+                "History",
+                "Geography",
+                "Sports",
+                "National and international current affairs",
+                "Indian polity",
+                "Environment and ecology",
+                "Defence",
+                "Art and culture",
+                "Basic science"
+              ]
+            },
+            {
+              "name": "Verbal Ability in English",
+              "topics": [
+                "Reading comprehension",
+                "Error detection",
+                "Sentence completion / filling in of correct word",
+                "Synonyms and antonyms",
+                "Vocabulary testing",
+                "Idioms and phrases"
+              ]
+            },
+            {
+              "name": "Numerical Ability",
+              "topics": [
+                "Decimal fraction",
+                "Simplification",
+                "Average",
+                "Profit and loss",
+                "Percentage",
+                "Ratio and proportion",
+                "Simple and compound interest",
+                "Time and work",
+                "Time and distance"
+              ]
+            },
+            {
+              "name": "Reasoning and Military Aptitude Test",
+              "topics": [
+                "Verbal reasoning",
+                "Non-verbal reasoning",
+                "Spatial ability",
+                "Embedded figures, figure classification and series"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afcat-ekt",
+      "exam": "EKT — Engineering Knowledge Test (Technical branch only)",
+      "applies_to_rule_ids": ["afcat-2-2026-ground-tech"],
+      "source_url": "https://careerairforce.gov.in/afcat-syllabus",
+      "source_section": "Official IAF 'AFCAT Syllabus' page — EKT section; AFCAT 02/2026 notification — Scheme of EKT",
+      "last_verified": "2026-07-11",
+      "verification_note": "EKT is taken in addition to AFCAT by Ground Duty (Technical) applicants. Stream-specific topics vary (Mechanical / Computer Science / Electrical & Electronics) — see the official syllabus page for the full stream-wise breakdown.",
+      "selection_note": "EKT: 50 questions, 150 marks, 45 minutes, +3 per correct / −1 per wrong, taken immediately after AFCAT.",
+      "papers": [
+        {
+          "name": "EKT",
+          "marks": 150,
+          "questions": 50,
+          "duration_minutes": 45,
+          "negative_marking": "1 mark deducted per wrong answer (each question carries 3 marks)",
+          "subjects": [
+            {
+              "name": "Fundamental Engineering",
+              "topics": [
+                "Engineering mathematics",
+                "Engineering physics",
+                "Engineering drawing"
+              ]
+            },
+            {
+              "name": "Specialised Branch Topics",
+              "topics": [
+                "Stream-specific core subjects — Mechanical / Computer Science / Electrical & Electronics (per official stream-wise syllabus)"
+              ]
+            },
+            {
+              "name": "Allied Engineering",
+              "topics": [
+                "Control engineering",
+                "Telecommunication systems",
+                "Microwave engineering",
+                "Instrumentation",
+                "Flight mechanics / aerodynamics basics (as applicable to stream)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "navy-inet",
+      "exam": "Indian Navy — INET (Officers' Entry)",
+      "applies_to_rule_ids": ["navy-ssc-jun-2026"],
+      "source_url": "https://www.joinindiannavy.gov.in/files/files/SYLLABUS%20FOR%20INET%20FOR%20OFFICERS.pdf",
+      "source_section": "Official 'Syllabus for INET for Officers' PDF, joinindiannavy.gov.in — Sections 1–4",
+      "last_verified": "2026-07-11",
+      "verification_note": "Section structure from the official Navy syllabus PDF; topic lists condensed from that document. Marking scheme cross-checked via secondary reporting — confirm in the current advertisement.",
+      "selection_note": "INET: 100 questions in 4 sections of 25 each (100 marks per section), 2 hours, negative marking applies. Shortlisting for SSB is merit-based per branch.",
+      "papers": [
+        {
+          "name": "INET Online Test",
+          "questions": 100,
+          "duration_minutes": 120,
+          "negative_marking": "Negative marking applies per official advertisement",
+          "subjects": [
+            {
+              "name": "Section I — English",
+              "weightage": "25 questions, 100 marks",
+              "topics": [
+                "Comprehension",
+                "Usage of words, sentence completion and correction",
+                "Punctuation and grammar",
+                "Vocabulary, antonyms and synonyms",
+                "Parts of speech, direct and indirect speech",
+                "Idioms and phrases, active and passive voice"
+              ]
+            },
+            {
+              "name": "Section II — Reasoning and Numerical Ability",
+              "weightage": "25 questions, 100 marks",
+              "topics": [
+                "Spatial, numerical, reasoning and associative ability",
+                "Sequences and series, missing numbers",
+                "Coding and decoding",
+                "Decimal fractions, ratio and proportion",
+                "Average, percentage, profit and loss, simple interest",
+                "Factoring and simplification"
+              ]
+            },
+            {
+              "name": "Section III — General Science and Mathematical Aptitude",
+              "weightage": "25 questions, 100 marks",
+              "topics": [
+                "Nature of matter, universe, planets, earth and satellites",
+                "Electricity and its applications",
+                "Motion, force and energy, work power and energy",
+                "Heat, temperature, sound and wave motion",
+                "Atomic structure, metals and non-metals",
+                "Measurements in science, scientific instruments",
+                "Arithmetic, geometry and algebra basics",
+                "Probability basics and set theory"
+              ]
+            },
+            {
+              "name": "Section IV — General Knowledge",
+              "weightage": "25 questions, 100 marks",
+              "topics": [
+                "History, culture and geography of India",
+                "Freedom movement",
+                "Defence and wars, national security",
+                "Sports and championships",
+                "Awards, books and authors",
+                "Important national facts, capitals and currencies",
+                "Current affairs and eminent personalities"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tes",
+      "exam": "Indian Army TES (10+2 Technical Entry Scheme)",
+      "applies_to_rule_ids": ["tes-56-2026"],
+      "source_url": "https://joinindianarmy.nic.in/",
+      "source_section": "TES-56 Notification — Selection Procedure (JEE Main based shortlisting)",
+      "last_verified": "2026-07-11",
+      "verification_note": "TES has NO separate written examination — shortlisting is by JEE (Main) All India Common Rank List cut-off, followed by SSB and medicals. Prepare via the NTA JEE (Main) syllabus.",
+      "selection_note": "No written exam. Selection: JEE (Main) CRL cut-off → SSB Interview (5 days) → Medical Examination → merit list.",
+      "papers": [
+        {
+          "name": "JEE (Main) — basis of shortlisting (conducted by NTA, not the Army)",
+          "subjects": [
+            {
+              "name": "Preparation pointer",
+              "topics": [
+                "Physics — NTA JEE (Main) Paper 1 syllabus",
+                "Chemistry — NTA JEE (Main) Paper 1 syllabus",
+                "Mathematics — NTA JEE (Main) Paper 1 syllabus",
+                "SSB preparation — OIR, PPDT, psychology, GTO and interview"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc",
+      "exam": "Army Cadet College (ACC) — Written Examination",
+      "applies_to_rule_ids": ["acc-2026"],
+      "source_url": "https://joinindianarmy.nic.in/",
+      "source_section": "ACC Entry notification, joinindianarmy.nic.in — Scheme of Written Examination",
+      "last_verified": "2026-07-11",
+      "verification_note": "Paper structure cross-checked from secondary reporting of the ACC notification; re-verify paper-wise marks against the current notification before relying on them.",
+      "selection_note": "Written exam (4 papers) → SSB Interview → Medical. Open to serving soldiers only.",
+      "papers": [
+        {
+          "name": "Paper I — General Mental Ability",
+          "duration_minutes": 120,
+          "subjects": [
+            {
+              "name": "Mental Ability",
+              "topics": [
+                "Verbal and non-verbal reasoning",
+                "Numerical ability",
+                "Logical analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper II — Current & General Awareness",
+          "duration_minutes": 120,
+          "subjects": [
+            {
+              "name": "Awareness",
+              "topics": [
+                "National and international current affairs",
+                "History and geography of India",
+                "Defence awareness",
+                "General science in daily life"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper III — Academic Content Test",
+          "duration_minutes": 120,
+          "subjects": [
+            {
+              "name": "Academic Content",
+              "topics": [
+                "Mathematics (up to Class 12 standard)",
+                "Physics and Chemistry fundamentals",
+                "Humanities basics"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper IV — Interactive Communicative English",
+          "duration_minutes": 120,
+          "subjects": [
+            {
+              "name": "English",
+              "topics": [
+                "Objective English — grammar, vocabulary, comprehension",
+                "Descriptive English — essay and précis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ta",
+      "exam": "Territorial Army Officer — Written Examination",
+      "applies_to_rule_ids": ["ta-officer-2026"],
+      "source_url": "https://territorialarmy.in/",
+      "source_section": "'Join Territorial Army as an Officer' advertisement PDF, territorialarmy.in — Scheme of Examination",
+      "last_verified": "2026-07-11",
+      "verification_note": "Pattern from the official TA advertisement: 2 papers × 2 parts × 50 questions; qualifying 40% per part, 50% aggregate; +1 / −0.5 marking.",
+      "selection_note": "Written (CBT) → Preliminary Interview Board (PIB) → SSB → Medical.",
+      "papers": [
+        {
+          "name": "Paper 1 — Reasoning and Elementary Mathematics",
+          "marks": 100,
+          "questions": 100,
+          "duration_minutes": 120,
+          "negative_marking": "0.5 mark deducted per wrong answer (each question carries 1 mark)",
+          "subjects": [
+            {
+              "name": "Part I — Reasoning",
+              "weightage": "50 questions, 50 marks",
+              "topics": [
+                "Verbal and non-verbal reasoning",
+                "Series, analogies and classification",
+                "Coding-decoding, direction sense",
+                "Blood relations, syllogisms"
+              ]
+            },
+            {
+              "name": "Part II — Elementary Mathematics",
+              "weightage": "50 questions, 50 marks",
+              "topics": [
+                "Arithmetic — number system, HCF/LCM, percentages, ratio and proportion, interest, profit and loss",
+                "Unitary method — time and work, time and distance",
+                "Elementary algebra and geometry",
+                "Mensuration and basic statistics"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paper 2 — General Knowledge and English",
+          "marks": 100,
+          "questions": 100,
+          "duration_minutes": 120,
+          "negative_marking": "0.5 mark deducted per wrong answer (each question carries 1 mark)",
+          "subjects": [
+            {
+              "name": "Part I — General Knowledge",
+              "weightage": "50 questions, 50 marks",
+              "topics": [
+                "Current events — national and international",
+                "History and geography of India",
+                "Indian polity and economy basics",
+                "Everyday science and defence awareness"
+              ]
+            },
+            {
+              "name": "Part II — English",
+              "weightage": "50 questions, 50 marks",
+              "topics": [
+                "Grammar and usage",
+                "Vocabulary — synonyms, antonyms, idioms",
+                "Comprehension",
+                "Sentence correction and arrangement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssc-gd",
+      "exam": "SSC GD Constable — Computer Based Examination",
+      "applies_to_rule_ids": ["ssc-gd-2026"],
+      "source_url": "https://ssc.gov.in/",
+      "source_section": "SSC GD Constable 2026 Notice, ssc.gov.in — Scheme of Examination (Annexure)",
+      "last_verified": "2026-07-11",
+      "verification_note": "Pattern per the SSC GD 2026 notice: 80 questions × 2 marks = 160, 60 minutes; negative marking 0.50 per wrong answer (cross-checked via secondary reporting — confirm in the notice PDF).",
+      "selection_note": "CBT → Physical Efficiency Test (PET) / Physical Standard Test (PST) → Medical → Document verification.",
+      "papers": [
+        {
+          "name": "Computer Based Examination",
+          "marks": 160,
+          "questions": 80,
+          "duration_minutes": 60,
+          "negative_marking": "0.50 mark deducted per wrong answer (each question carries 2 marks)",
+          "subjects": [
+            {
+              "name": "General Intelligence and Reasoning",
+              "weightage": "20 questions, 40 marks",
+              "topics": [
+                "Analogies, similarities and differences",
+                "Spatial visualisation and orientation",
+                "Coding and decoding",
+                "Non-verbal series, figural classification",
+                "Arithmetical reasoning"
+              ]
+            },
+            {
+              "name": "General Knowledge and General Awareness",
+              "weightage": "20 questions, 40 marks",
+              "topics": [
+                "India and its neighbouring countries",
+                "Sports, history, culture, geography",
+                "Economic scene, general polity, Indian Constitution",
+                "Scientific research",
+                "Current affairs"
+              ]
+            },
+            {
+              "name": "Elementary Mathematics",
+              "weightage": "20 questions, 40 marks",
+              "topics": [
+                "Number systems and computation of whole numbers",
+                "Decimals and fractions, relationship between numbers",
+                "Percentages, ratio and proportion, averages",
+                "Interest, profit and loss, discount",
+                "Mensuration, time and distance, time and work"
+              ]
+            },
+            {
+              "name": "English / Hindi (choice of medium)",
+              "weightage": "20 questions, 40 marks",
+              "topics": [
+                "Basic comprehension",
+                "Grammar and usage",
+                "Vocabulary — synonyms, antonyms, spellings",
+                "Fill in the blanks and error spotting"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

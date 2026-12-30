@@ -1,0 +1,65 @@
+{
+  "$schema_note": "Personal Information Questionnaire used by the Loop-5 SSB module. The PIQ is filled in at the Selection Centre and is the interviewing officer's main source of questions, but the Services do not publish a blank copy on an official host — so this structure is provenance 'convention': it follows the widely-reported PIQ layout closely enough to rehearse against, and the UI says as much. Each field carries interview_hooks, the question stems the mock interviewer builds from that answer, which is what makes the interview personal to the candidate rather than generic.",
+  "provenance": "convention",
+  "convention_note": "Field layout follows the widely-reported PIQ format. It is a rehearsal aid, not a reproduction of the official form.",
+  "sections": [
+    {
+      "id": "personal",
+      "name": "Personal",
+      "fields": [
+        { "id": "full_name", "label": "Full name", "type": "text", "required": true, "interview_hooks": [] },
+        { "id": "date_of_birth", "label": "Date of birth", "type": "date", "required": true, "interview_hooks": [] },
+        { "id": "place_of_birth", "label": "Place of birth", "type": "text", "required": true, "interview_hooks": ["Tell me about {place_of_birth}. What is it known for?"] },
+        { "id": "home_town", "label": "Home town / district", "type": "text", "required": true, "interview_hooks": ["Who is the district magistrate of your district?", "What are the main crops or industries around {home_town}?"] },
+        { "id": "state", "label": "State", "type": "text", "required": true, "interview_hooks": ["Who is the chief minister of {state}?", "Name two problems {state} is facing today."] },
+        { "id": "mother_tongue", "label": "Mother tongue", "type": "text", "required": false, "interview_hooks": [] },
+        { "id": "marital_status", "label": "Marital status", "type": "select", "options": ["Unmarried", "Married"], "required": true, "interview_hooks": [] }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "fields": [
+        { "id": "father_occupation", "label": "Father's occupation", "type": "text", "required": true, "interview_hooks": ["What exactly does your father do as a {father_occupation}?", "Do you understand your father's work well enough to explain it?"] },
+        { "id": "father_income", "label": "Father's monthly income (approx.)", "type": "text", "required": false, "interview_hooks": ["Does the family income cover your expenses, and how do you manage yours?"] },
+        { "id": "father_education", "label": "Father's education", "type": "text", "required": false, "interview_hooks": [] },
+        { "id": "mother_occupation", "label": "Mother's occupation", "type": "text", "required": true, "interview_hooks": ["Tell me about your mother's day."] },
+        { "id": "siblings", "label": "Brothers and sisters (number and what they do)", "type": "textarea", "required": false, "interview_hooks": ["Which of your siblings are you closest to, and why?", "Who is doing better than you in the family, and how do you feel about that?"] },
+        { "id": "family_influence", "label": "Who has influenced you most, and how?", "type": "textarea", "required": false, "interview_hooks": ["You said {family_influence} influenced you. Give me one concrete thing that changed because of them."] }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "fields": [
+        { "id": "class_10", "label": "Class 10 — board and percentage", "type": "text", "required": true, "interview_hooks": ["Your Class 10 result was {class_10}. Were you satisfied with it?"] },
+        { "id": "class_12", "label": "Class 12 — board, stream and percentage", "type": "text", "required": true, "interview_hooks": ["Why did you choose that stream in Class 12?", "Your Class 12 result was {class_12}. What would you change about how you prepared?"] },
+        { "id": "graduation", "label": "Graduation — course, college and percentage (if applicable)", "type": "text", "required": false, "interview_hooks": ["Why did you choose {graduation}?", "Which subject in your course did you enjoy least, and why?"] },
+        { "id": "medium", "label": "Medium of instruction", "type": "text", "required": false, "interview_hooks": [] },
+        { "id": "education_gap", "label": "Any break in studies (with reason)", "type": "textarea", "required": false, "interview_hooks": ["Tell me honestly about the break in your studies."] }
+      ]
+    },
+    {
+      "id": "activities",
+      "name": "Activities and responsibility",
+      "fields": [
+        { "id": "games", "label": "Games and sports played, and level reached", "type": "textarea", "required": false, "interview_hooks": ["You play {games}. What position, and who is your team's best player?", "What did losing a match teach you?"] },
+        { "id": "hobbies", "label": "Hobbies", "type": "textarea", "required": false, "interview_hooks": ["You listed {hobbies}. Tell me the last time you actually did it.", "How does {hobbies} tell me anything about you?"] },
+        { "id": "positions", "label": "Positions of responsibility held", "type": "textarea", "required": false, "interview_hooks": ["As {positions}, what was the hardest decision you had to take?", "Did anyone under you resent your authority?"] },
+        { "id": "ncc", "label": "NCC / NSS / scouting (wing, certificate, camps)", "type": "text", "required": false, "interview_hooks": ["What did you actually learn at camp that you use now?"] },
+        { "id": "extracurricular", "label": "Other activities, prizes and distinctions", "type": "textarea", "required": false, "interview_hooks": ["Tell me about {extracurricular}."] }
+      ]
+    },
+    {
+      "id": "service",
+      "name": "Service preference",
+      "fields": [
+        { "id": "commission_choice", "label": "Service and entry you are applying for", "type": "text", "required": true, "interview_hooks": ["Why {commission_choice} rather than any other entry?", "If you are not recommended, what will you do next?"] },
+        { "id": "attempts", "label": "Number of previous SSB attempts (and results)", "type": "text", "required": false, "interview_hooks": ["What did you change after your last attempt?"] },
+        { "id": "why_defence", "label": "Why do you want to join the armed forces?", "type": "textarea", "required": true, "interview_hooks": ["You wrote: \"{why_defence}\". Is that a reason to join, or a reason to admire the forces from outside?", "What is the part of service life you expect to dislike?"] },
+        { "id": "strengths", "label": "Three of your strengths", "type": "textarea", "required": true, "interview_hooks": ["You claim {strengths}. Give me an instance from the last six months.", "Who else would say that about you?"] },
+        { "id": "weaknesses", "label": "Three of your weaknesses and what you are doing about them", "type": "textarea", "required": true, "interview_hooks": ["You named {weaknesses}. What specifically have you done about it this month?", "Has that weakness ever cost someone else something?"] }
+      ]
+    }
+  ]
+}

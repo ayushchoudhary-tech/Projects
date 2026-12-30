@@ -1,0 +1,349 @@
+{
+  "$schema_note": "Machine-readable written-exam patterns used by the mock-test engine (Loop 4). Same sourcing policy as eligibility-rules.json: every pattern carries source_url (official host only) + last_verified, and NOTHING here is guessed. Per-question marks that the notification states only as paper totals are arithmetic derivations, recorded verbatim in marks_derivation. Where the conducting body does NOT publish a subject-wise question split, the section carries split_basis 'derived_from_syllabus' and the generator apportions questions in proportion to the syllabus topic counts at run time - the config never stores an invented distribution. Deliberately absent: INET (the official advertisement states that negative marking applies but publishes no per-question deduction or paper total), ACC and TES (no published question count / JEE-based shortlisting). Re-verify with: node scripts/verify-data.mjs --list",
+  "patterns": [
+    {
+      "id": "nda-maths",
+      "exam": "UPSC NDA & NA",
+      "paper_name": "Paper I — Mathematics",
+      "syllabus_ids": ["nda"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "NDA & NA (II) 2026 Notification — Appendix-I, Part A (Scheme of Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "Paper totals (120 questions, 300 marks, 150 minutes) and the one-third negative marking rule are stated in the Scheme of Examination; re-verify against the notification PDF each cycle.",
+      "total_questions": 120,
+      "total_marks": 300,
+      "duration_minutes": 150,
+      "marks_per_correct": 2.5,
+      "negative_marks_per_wrong": 0.83,
+      "marks_derivation": "300 marks ÷ 120 questions = 2.5 per correct; one-third of 2.5 = 0.83 deducted per wrong answer (the notification states 0.83).",
+      "marking_note": "1/3 of the marks of the question deducted per wrong answer (0.83 marks)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "Mathematics",
+          "questions": 120,
+          "marks": 300,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": [
+            "Algebra",
+            "Matrices and Determinants",
+            "Trigonometry",
+            "Analytical Geometry (2D and 3D)",
+            "Differential Calculus",
+            "Integral Calculus and Differential Equations",
+            "Vector Algebra",
+            "Statistics and Probability"
+          ],
+          "split_note": "UPSC does not publish a subject-wise question split for Paper I. Questions are apportioned in proportion to syllabus topic counts."
+        }
+      ]
+    },
+    {
+      "id": "nda-gat",
+      "exam": "UPSC NDA & NA",
+      "paper_name": "Paper II — General Ability Test",
+      "syllabus_ids": ["nda"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "NDA & NA (II) 2026 Notification — Appendix-I, Part A (Scheme of Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "Paper totals (150 questions, 600 marks, 150 minutes) and the Part A / Part B mark split (English 200, General Knowledge 400) are stated in the Scheme of Examination.",
+      "total_questions": 150,
+      "total_marks": 600,
+      "duration_minutes": 150,
+      "marks_per_correct": 4,
+      "negative_marks_per_wrong": 1.33,
+      "marks_derivation": "600 marks ÷ 150 questions = 4 per correct; one-third of 4 = 1.33 deducted per wrong answer (the notification states 1.33).",
+      "marking_note": "1/3 of the marks of the question deducted per wrong answer (1.33 marks)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "Part A — English",
+          "questions": 50,
+          "marks": 200,
+          "split_basis": "official",
+          "syllabus_subjects": ["Part A — English"],
+          "split_note": "Part A carries 200 of the 600 marks per the notification; at 4 marks a question that is 50 questions."
+        },
+        {
+          "name": "Part B — General Knowledge",
+          "questions": 100,
+          "marks": 400,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": [
+            "Part B §A — Physics",
+            "Part B §B — Chemistry",
+            "Part B §C — General Science",
+            "Part B §D — History, Freedom Movement etc.",
+            "Part B §E — Geography",
+            "Part B §F — Current Events"
+          ],
+          "split_note": "Part B carries 400 of the 600 marks per the notification (100 questions at 4 marks). UPSC does not publish the split across sections A-F; questions are apportioned in proportion to syllabus topic counts."
+        }
+      ]
+    },
+    {
+      "id": "cds-english",
+      "exam": "UPSC CDS",
+      "paper_name": "Paper 1 — English",
+      "syllabus_ids": ["cds", "cds-ota"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "CDS (II) 2026 Notification — Appendix-I, Part A (Scheme of Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "120 questions, 100 marks, 2 hours, one-third negative marking per the Scheme of Examination. The same English paper is taken by IMA/INA/AFA and OTA candidates.",
+      "total_questions": 120,
+      "total_marks": 100,
+      "duration_minutes": 120,
+      "marks_per_correct": 0.8333,
+      "negative_marks_per_wrong": 0.2778,
+      "marks_derivation": "100 marks ÷ 120 questions = 0.8333 per correct; one-third of that = 0.2778 deducted per wrong answer.",
+      "marking_note": "1/3 of the marks of the question deducted per wrong answer",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "English Language",
+          "questions": 120,
+          "marks": 100,
+          "split_basis": "official",
+          "syllabus_subjects": ["English Language"],
+          "split_note": "Single-subject paper."
+        }
+      ]
+    },
+    {
+      "id": "cds-gk",
+      "exam": "UPSC CDS",
+      "paper_name": "Paper 2 — General Knowledge",
+      "syllabus_ids": ["cds", "cds-ota"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "CDS (II) 2026 Notification — Appendix-I, Part A (Scheme of Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "120 questions, 100 marks, 2 hours, one-third negative marking per the Scheme of Examination.",
+      "total_questions": 120,
+      "total_marks": 100,
+      "duration_minutes": 120,
+      "marks_per_correct": 0.8333,
+      "negative_marks_per_wrong": 0.2778,
+      "marks_derivation": "100 marks ÷ 120 questions = 0.8333 per correct; one-third of that = 0.2778 deducted per wrong answer.",
+      "marking_note": "1/3 of the marks of the question deducted per wrong answer",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "General Knowledge",
+          "questions": 120,
+          "marks": 100,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": ["General Knowledge"],
+          "split_note": "UPSC does not publish a split across the General Knowledge sub-areas (history, geography, general science, polity, economics, current events, defence)."
+        }
+      ]
+    },
+    {
+      "id": "cds-maths",
+      "exam": "UPSC CDS",
+      "paper_name": "Paper 3 — Elementary Mathematics",
+      "syllabus_ids": ["cds"],
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "source_section": "CDS (II) 2026 Notification — Appendix-I, Part A (Scheme of Examination)",
+      "last_verified": "2026-07-11",
+      "verification_note": "100 questions, 100 marks, 2 hours, one-third negative marking. This paper is NOT taken by OTA candidates.",
+      "total_questions": 100,
+      "total_marks": 100,
+      "duration_minutes": 120,
+      "marks_per_correct": 1,
+      "negative_marks_per_wrong": 0.3333,
+      "marks_derivation": "100 marks ÷ 100 questions = 1 per correct; one-third of 1 = 0.3333 deducted per wrong answer.",
+      "marking_note": "1/3 of the marks of the question deducted per wrong answer",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "Elementary Mathematics",
+          "questions": 100,
+          "marks": 100,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": [
+            "Arithmetic",
+            "Algebra",
+            "Trigonometry",
+            "Geometry",
+            "Mensuration",
+            "Statistics"
+          ],
+          "split_note": "UPSC does not publish a subject-wise question split; questions are apportioned in proportion to syllabus topic counts."
+        }
+      ]
+    },
+    {
+      "id": "afcat",
+      "exam": "AFCAT",
+      "paper_name": "AFCAT Online Test",
+      "syllabus_ids": ["afcat"],
+      "source_url": "https://careerairforce.gov.in/afcat-syllabus",
+      "source_section": "Official IAF 'AFCAT Syllabus' page and AFCAT 02/2026 notification — Scheme of Online Test",
+      "last_verified": "2026-07-11",
+      "verification_note": "100 questions, 300 marks, 2 hours; 3 marks per correct answer and 1 mark deducted per wrong answer, per the Scheme of Online Test.",
+      "total_questions": 100,
+      "total_marks": 300,
+      "duration_minutes": 120,
+      "marks_per_correct": 3,
+      "negative_marks_per_wrong": 1,
+      "marks_derivation": "Stated directly in the scheme: 3 marks per correct answer, 1 mark deducted per wrong answer.",
+      "marking_note": "1 mark deducted per wrong answer (each question carries 3 marks)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "AFCAT Online Test",
+          "questions": 100,
+          "marks": 300,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": [
+            "General Awareness",
+            "Verbal Ability in English",
+            "Numerical Ability",
+            "Reasoning and Military Aptitude Test"
+          ],
+          "split_note": "The IAF does not publish a section-wise question count for AFCAT; questions are apportioned in proportion to syllabus topic counts."
+        }
+      ]
+    },
+    {
+      "id": "afcat-ekt",
+      "exam": "AFCAT",
+      "paper_name": "EKT — Engineering Knowledge Test",
+      "syllabus_ids": ["afcat-ekt"],
+      "source_url": "https://careerairforce.gov.in/afcat-syllabus",
+      "source_section": "Official IAF 'AFCAT Syllabus' page — EKT section; AFCAT 02/2026 notification — Scheme of EKT",
+      "last_verified": "2026-07-11",
+      "verification_note": "50 questions, 150 marks, 45 minutes; 3 marks per correct and 1 mark deducted per wrong answer. Technical branch candidates only.",
+      "total_questions": 50,
+      "total_marks": 150,
+      "duration_minutes": 45,
+      "marks_per_correct": 3,
+      "negative_marks_per_wrong": 1,
+      "marks_derivation": "Stated directly in the scheme: 3 marks per correct answer, 1 mark deducted per wrong answer.",
+      "marking_note": "1 mark deducted per wrong answer (each question carries 3 marks)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "EKT",
+          "questions": 50,
+          "marks": 150,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": [
+            "Fundamental Engineering",
+            "Specialised Branch Topics",
+            "Allied Engineering"
+          ],
+          "split_note": "No official section-wise question count is published."
+        }
+      ]
+    },
+    {
+      "id": "ta-paper-1",
+      "exam": "Territorial Army Officer",
+      "paper_name": "Paper 1 — Reasoning and Elementary Mathematics",
+      "syllabus_ids": ["ta"],
+      "source_url": "https://territorialarmy.in/",
+      "source_section": "'Join Territorial Army as an Officer' advertisement PDF — Scheme of Examination",
+      "last_verified": "2026-07-11",
+      "verification_note": "100 questions, 100 marks, 2 hours; 0.5 mark deducted per wrong answer per the Scheme of Examination.",
+      "total_questions": 100,
+      "total_marks": 100,
+      "duration_minutes": 120,
+      "marks_per_correct": 1,
+      "negative_marks_per_wrong": 0.5,
+      "marks_derivation": "100 marks ÷ 100 questions = 1 per correct; the advertisement states 0.5 mark deducted per wrong answer.",
+      "marking_note": "0.5 mark deducted per wrong answer (each question carries 1 mark)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "Reasoning and Elementary Mathematics",
+          "questions": 100,
+          "marks": 100,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": ["Part I — Reasoning", "Part II — Elementary Mathematics"],
+          "split_note": "The advertisement names both parts but publishes no question count for each."
+        }
+      ]
+    },
+    {
+      "id": "ta-paper-2",
+      "exam": "Territorial Army Officer",
+      "paper_name": "Paper 2 — General Knowledge and English",
+      "syllabus_ids": ["ta"],
+      "source_url": "https://territorialarmy.in/",
+      "source_section": "'Join Territorial Army as an Officer' advertisement PDF — Scheme of Examination",
+      "last_verified": "2026-07-11",
+      "verification_note": "100 questions, 100 marks, 2 hours; 0.5 mark deducted per wrong answer per the Scheme of Examination.",
+      "total_questions": 100,
+      "total_marks": 100,
+      "duration_minutes": 120,
+      "marks_per_correct": 1,
+      "negative_marks_per_wrong": 0.5,
+      "marks_derivation": "100 marks ÷ 100 questions = 1 per correct; the advertisement states 0.5 mark deducted per wrong answer.",
+      "marking_note": "0.5 mark deducted per wrong answer (each question carries 1 mark)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "General Knowledge and English",
+          "questions": 100,
+          "marks": 100,
+          "split_basis": "derived_from_syllabus",
+          "syllabus_subjects": ["Part I — General Knowledge", "Part II — English"],
+          "split_note": "The advertisement names both parts but publishes no question count for each."
+        }
+      ]
+    },
+    {
+      "id": "ssc-gd",
+      "exam": "SSC GD Constable",
+      "paper_name": "Computer Based Examination",
+      "syllabus_ids": ["ssc-gd"],
+      "source_url": "https://ssc.gov.in/",
+      "source_section": "SSC GD Constable 2026 Notice — Scheme of Examination (Annexure)",
+      "last_verified": "2026-07-11",
+      "verification_note": "80 questions, 160 marks, 60 minutes, 20 questions from each of the four parts; 0.50 mark deducted per wrong answer. SSC publishes the part-wise question count, so this is the one fully official distribution in this file.",
+      "total_questions": 80,
+      "total_marks": 160,
+      "duration_minutes": 60,
+      "marks_per_correct": 2,
+      "negative_marks_per_wrong": 0.5,
+      "marks_derivation": "160 marks ÷ 80 questions = 2 per correct; the notice states 0.50 mark deducted per wrong answer.",
+      "marking_note": "0.50 mark deducted per wrong answer (each question carries 2 marks)",
+      "sectional_timing": false,
+      "sections": [
+        {
+          "name": "General Intelligence and Reasoning",
+          "questions": 20,
+          "marks": 40,
+          "split_basis": "official",
+          "syllabus_subjects": ["General Intelligence and Reasoning"],
+          "split_note": "20 questions / 40 marks per the Scheme of Examination."
+        },
+        {
+          "name": "General Knowledge and General Awareness",
+          "questions": 20,
+          "marks": 40,
+          "split_basis": "official",
+          "syllabus_subjects": ["General Knowledge and General Awareness"],
+          "split_note": "20 questions / 40 marks per the Scheme of Examination."
+        },
+        {
+          "name": "Elementary Mathematics",
+          "questions": 20,
+          "marks": 40,
+          "split_basis": "official",
+          "syllabus_subjects": ["Elementary Mathematics"],
+          "split_note": "20 questions / 40 marks per the Scheme of Examination."
+        },
+        {
+          "name": "English / Hindi",
+          "questions": 20,
+          "marks": 40,
+          "split_basis": "official",
+          "syllabus_subjects": ["English / Hindi (choice of medium)"],
+          "split_note": "20 questions / 40 marks per the Scheme of Examination."
+        }
+      ]
+    }
+  ]
+}

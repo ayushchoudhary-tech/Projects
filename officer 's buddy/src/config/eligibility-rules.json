@@ -1,0 +1,426 @@
+{
+  "$schema_note": "Each entry mirrors the wording of the official notification it was taken from. source_url points to the official body; last_verified is the date the figures were last checked; verification_note flags anything still to be re-confirmed against the official PDF. Rules change with every notification cycle — update this file, never the engine.",
+  "rules": [
+    {
+      "id": "nda-2-2026-army",
+      "exam": "UPSC NDA & NA (II) 2026",
+      "entry": "National Defence Academy — Army Wing",
+      "organization": "indian_army",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC NDA (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2008-01-01",
+        "born_on_or_before": "2011-01-01",
+        "description": "Born not earlier than 01 Jan 2008 and not later than 01 Jan 2011"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "12th_appearing",
+        "description": "Class 12 pass (or appearing) of the 10+2 pattern from a recognised board"
+      },
+      "notes": [
+        "Candidates must remain unmarried until completion of training.",
+        "Persons of Indian origin migrated from certain countries may be eligible with a Certificate of Eligibility — see notification.",
+        "No age relaxation is permissible under UPSC NDA rules."
+      ]
+    },
+    {
+      "id": "nda-2-2026-af-navy",
+      "exam": "UPSC NDA & NA (II) 2026",
+      "entry": "National Defence Academy — Air Force & Naval Wings (incl. 10+2 Cadet Entry, INA)",
+      "organization": "indian_air_force",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC NDA (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2008-01-01",
+        "born_on_or_before": "2011-01-01",
+        "description": "Born not earlier than 01 Jan 2008 and not later than 01 Jan 2011"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "12th_appearing",
+        "requires_physics_and_maths_12th": true,
+        "description": "Class 12 pass (or appearing) with Physics, Chemistry and Mathematics"
+      },
+      "notes": [
+        "Candidates must remain unmarried until completion of training.",
+        "No age relaxation is permissible under UPSC NDA rules."
+      ]
+    },
+    {
+      "id": "cds-2-2026-ima",
+      "exam": "UPSC CDS (II) 2026",
+      "entry": "Indian Military Academy (IMA), Dehradun",
+      "organization": "indian_army",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC CDS (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2003-07-02",
+        "born_on_or_before": "2008-07-01",
+        "description": "Born not earlier than 02 Jul 2003 and not later than 01 Jul 2008"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "description": "Degree of a recognised university or equivalent (final-year candidates may apply)"
+      }
+    },
+    {
+      "id": "cds-2-2026-ina",
+      "exam": "UPSC CDS (II) 2026",
+      "entry": "Indian Naval Academy (INA), Ezhimala",
+      "organization": "indian_navy",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC CDS (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2003-07-02",
+        "born_on_or_before": "2008-07-01",
+        "description": "Born not earlier than 02 Jul 2003 and not later than 01 Jul 2008"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "requires_engineering_degree": true,
+        "description": "Degree in Engineering from a recognised university/institution"
+      }
+    },
+    {
+      "id": "cds-2-2026-afa",
+      "exam": "UPSC CDS (II) 2026",
+      "entry": "Air Force Academy (AFA), Hyderabad",
+      "organization": "indian_air_force",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC CDS (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle. Degree-with-Physics&Maths OR BE/BTech both qualify — the config encodes the Physics & Maths route; engineering graduates should also select 'Physics and Maths at 10+2' if applicable.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2003-07-02",
+        "born_on_or_before": "2007-07-01",
+        "description": "Born not earlier than 02 Jul 2003 and not later than 01 Jul 2007 (relaxable to 26 years for DGCA CPL holders)"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "requires_physics_and_maths_12th": true,
+        "description": "Degree of a recognised university with Physics and Mathematics at 10+2 level, or Bachelor of Engineering"
+      },
+      "notes": [
+        "Upper age relaxable to 26 years for holders of a valid DGCA Commercial Pilot Licence."
+      ]
+    },
+    {
+      "id": "cds-2-2026-ota-men",
+      "exam": "UPSC CDS (II) 2026",
+      "entry": "Officers' Training Academy (OTA), Chennai — SSC (Men)",
+      "organization": "indian_army",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC CDS (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2002-07-02",
+        "born_on_or_before": "2008-07-01",
+        "description": "Born not earlier than 02 Jul 2002 and not later than 01 Jul 2008"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "description": "Degree of a recognised university or equivalent (final-year candidates may apply)"
+      }
+    },
+    {
+      "id": "cds-2-2026-ota-women",
+      "exam": "UPSC CDS (II) 2026",
+      "entry": "Officers' Training Academy (OTA), Chennai — SSC (Women, Non-Technical)",
+      "organization": "indian_army",
+      "conducting_body": "UPSC",
+      "source_url": "https://upsc.gov.in/examinations/active-examinations",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official UPSC CDS (II) 2026 notification; re-verify against the notification PDF on upsc.gov.in before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2002-07-02",
+        "born_on_or_before": "2008-07-01",
+        "description": "Born not earlier than 02 Jul 2002 and not later than 01 Jul 2008"
+      },
+      "gender_allowed": ["female"],
+      "marital_status_allowed": [
+        "unmarried",
+        "issueless_widow",
+        "issueless_divorcee"
+      ],
+      "nationality_allowed": ["indian", "nepal"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "description": "Degree of a recognised university or equivalent (final-year candidates may apply)"
+      },
+      "notes": [
+        "Unmarried women, issueless widows who have not remarried and issueless divorcees (in possession of divorce documents) who have not remarried are eligible."
+      ]
+    },
+    {
+      "id": "afcat-2-2026-flying",
+      "exam": "AFCAT 02/2026",
+      "entry": "Indian Air Force — Flying Branch",
+      "organization": "indian_air_force",
+      "conducting_body": "Indian Air Force (AFCAT Cell)",
+      "source_url": "https://indianairforce.nic.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official AFCAT 02/2026 notification (afcat.cdac.in); re-verify against the notification PDF before each cycle. AFCAT permits candidates below 25 to be unmarried only — this config encodes the unmarried requirement; candidates above 25 should check the notification.",
+      "age": {
+        "type": "age_range",
+        "min_years": 20,
+        "max_years": 24,
+        "as_on": "2027-07-01",
+        "description": "20 to 24 years as on 01 Jul 2027 (upper limit 26 for valid DGCA CPL holders)"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "requires_physics_and_maths_12th": true,
+        "min_degree_percentage": 60,
+        "description": "Graduation (3-year degree) with minimum 60%, and Physics & Mathematics at 10+2 with 50% each (or BE/BTech with 60%)"
+      },
+      "notes": [
+        "Upper age relaxable to 26 years for holders of a valid DGCA Commercial Pilot Licence."
+      ]
+    },
+    {
+      "id": "afcat-2-2026-ground-tech",
+      "exam": "AFCAT 02/2026",
+      "entry": "Indian Air Force — Ground Duty (Technical)",
+      "organization": "indian_air_force",
+      "conducting_body": "Indian Air Force (AFCAT Cell)",
+      "source_url": "https://indianairforce.nic.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official AFCAT 02/2026 notification (afcat.cdac.in); re-verify against the notification PDF before each cycle.",
+      "age": {
+        "type": "age_range",
+        "min_years": 20,
+        "max_years": 26,
+        "as_on": "2027-07-01",
+        "description": "20 to 26 years as on 01 Jul 2027"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "requires_engineering_degree": true,
+        "min_degree_percentage": 60,
+        "description": "Four-year engineering/technology degree (or equivalent) with minimum 60%"
+      },
+      "notes": [
+        "Candidates below 25 years must be unmarried as per Air Force rules."
+      ]
+    },
+    {
+      "id": "afcat-2-2026-ground-nontech",
+      "exam": "AFCAT 02/2026",
+      "entry": "Indian Air Force — Ground Duty (Non-Technical)",
+      "organization": "indian_air_force",
+      "conducting_body": "Indian Air Force (AFCAT Cell)",
+      "source_url": "https://indianairforce.nic.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official AFCAT 02/2026 notification (afcat.cdac.in); re-verify against the notification PDF before each cycle.",
+      "age": {
+        "type": "age_range",
+        "min_years": 20,
+        "max_years": 26,
+        "as_on": "2027-07-01",
+        "description": "20 to 26 years as on 01 Jul 2027"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "min_degree_percentage": 60,
+        "description": "Graduation (minimum 3-year degree) with minimum 60% (branch-specific requirements vary — see notification)"
+      },
+      "notes": [
+        "Candidates below 25 years must be unmarried as per Air Force rules."
+      ]
+    },
+    {
+      "id": "tes-56-2026",
+      "exam": "Indian Army TES-56 (10+2 Technical Entry Scheme), Jan 2027 course",
+      "entry": "Technical Entry Scheme — Permanent Commission",
+      "organization": "indian_army",
+      "conducting_body": "Indian Army (Rtg Dte)",
+      "source_url": "https://joinindianarmy.nic.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the official TES-56 notification on joinindianarmy.nic.in; re-verify against the notification PDF before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2007-07-01",
+        "born_on_or_before": "2010-07-01",
+        "description": "16½–19½ years on first day of month of course commencement: born between 01 Jul 2007 and 01 Jul 2010 (both inclusive)"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "12th",
+        "requires_physics_and_maths_12th": true,
+        "min_pcm_percentage": 60,
+        "requires_jee_mains": true,
+        "description": "Class 12 with minimum 60% aggregate in Physics, Chemistry & Mathematics, and appeared in JEE (Main)"
+      },
+      "notes": [
+        "Shortlisting for SSB is based on the JEE (Main) Common Rank List cut-off fixed by Army HQ."
+      ]
+    },
+    {
+      "id": "navy-ssc-jun-2026",
+      "exam": "Indian Navy SSC Officer (Jun 2026 batch, incl. INET-based entries)",
+      "entry": "Short Service Commission — Executive/Technical/Education branches",
+      "organization": "indian_navy",
+      "conducting_body": "Indian Navy (DMPR)",
+      "source_url": "https://www.joinindiannavy.gov.in/files/Advertisement_SSC_Jun_2026.pdf",
+      "last_verified": "2026-07-11",
+      "verification_note": "UNVERIFIED DETAIL: branch-wise date-of-birth windows differ per branch in the official advertisement PDF and could not be machine-read; the 19–25 range below is the general envelope reported for this batch. Re-verify branch-specific windows against the PDF before relying on this entry.",
+      "age": {
+        "type": "age_range",
+        "min_years": 19,
+        "max_years": 25,
+        "as_on": "2026-06-01",
+        "description": "Approximately 19–25 years depending on branch (see official advertisement for branch-wise DOB windows)"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": ["unmarried"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "graduate_appearing",
+        "requires_engineering_degree": true,
+        "min_degree_percentage": 60,
+        "description": "BE/BTech with minimum 60% (final-year candidates: marks up to 5th semester considered); some branches accept other degrees — see advertisement"
+      }
+    },
+    {
+      "id": "acc-2026",
+      "exam": "Army Cadet College (ACC) Entry",
+      "entry": "ACC Wing, IMA — for serving soldiers",
+      "organization": "indian_army",
+      "conducting_body": "Indian Army",
+      "source_url": "https://joinindianarmy.nic.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from secondary reporting of the ACC entry notified on joinindianarmy.nic.in; the age reference date follows the course-commencement wording of each notification — re-verify before each cycle.",
+      "age": {
+        "type": "age_range",
+        "min_years": 20,
+        "max_years": 27,
+        "as_on": "2027-01-01",
+        "description": "20 to 27 years on the date of course commencement (per notification)"
+      },
+      "gender_allowed": ["male"],
+      "marital_status_allowed": ["unmarried", "married"],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "12th",
+        "description": "Class 12 (10+2) or equivalent from a recognised board"
+      },
+      "requires_serving_soldier": true,
+      "min_service_years": 2,
+      "notes": [
+        "Open only to serving soldiers of the Indian Army with a minimum of 2 years of service, Commanding Officer's recommendation and a clean service record."
+      ]
+    },
+    {
+      "id": "ta-officer-2026",
+      "exam": "Territorial Army Officer Commission 2026",
+      "entry": "Territorial Army — Officer (Civilian candidates)",
+      "organization": "territorial_army",
+      "conducting_body": "Territorial Army Directorate",
+      "source_url": "https://territorialarmy.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from the official Territorial Army advertisement (territorialarmy.in) and secondary reporting; re-verify against the current advertisement before each cycle.",
+      "age": {
+        "type": "age_range",
+        "min_years": 18,
+        "max_years": 42,
+        "as_on": "2026-05-19",
+        "description": "18 to 42 years as on the last date of application (19 May 2026)"
+      },
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": [
+        "unmarried",
+        "married",
+        "issueless_widow",
+        "issueless_divorcee"
+      ],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "graduate",
+        "description": "Graduate from a recognised university"
+      },
+      "requires_gainful_employment": true,
+      "disallow_serving_soldier": true,
+      "notes": [
+        "Serving personnel of the Regular Army, Navy, Air Force, Police, paramilitary forces and similar organisations are not eligible.",
+        "Candidates must be gainfully employed."
+      ]
+    },
+    {
+      "id": "ssc-gd-2026",
+      "exam": "SSC GD Constable 2026 (CAPF/SSF/Assam Rifles)",
+      "entry": "Constable (General Duty)",
+      "organization": "capf_ssc",
+      "conducting_body": "Staff Selection Commission",
+      "source_url": "https://ssc.gov.in/",
+      "last_verified": "2026-07-11",
+      "verification_note": "Figures cross-checked from the official SSC GD 2026 notice on ssc.gov.in and secondary reporting; re-verify against the notice PDF before each cycle.",
+      "age": {
+        "type": "dob_window",
+        "born_on_or_after": "2003-01-02",
+        "born_on_or_before": "2008-01-01",
+        "description": "18–23 years as on 01 Jan 2026: born between 02 Jan 2003 and 01 Jan 2008"
+      },
+      "age_relaxations": [
+        { "category": "obc", "extra_years": 3 },
+        { "category": "sc", "extra_years": 5 },
+        { "category": "st", "extra_years": 5 }
+      ],
+      "gender_allowed": ["male", "female"],
+      "marital_status_allowed": [
+        "unmarried",
+        "married",
+        "issueless_widow",
+        "issueless_divorcee"
+      ],
+      "nationality_allowed": ["indian"],
+      "education": {
+        "min_level": "10th",
+        "description": "Matriculation (Class 10) from a recognised board by the cutoff date"
+      }
+    }
+  ]
+}
